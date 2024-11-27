@@ -7,8 +7,8 @@ Een SVG bestaat uit vectoren in plaats van pixels. Hierdoor kun je hem zo groot 
 Bron: https://www.siteground.com/kb/what-is-an-svg-file/
 
 ## Researchbronnen
-https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax#try_it
-https://www.d3indepth.com/scales/
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax#try_it<br>
+https://www.d3indepth.com/scales/<br>
 https://svelte.dev/docs/svelte/bind
 
 ## Gebruikte API('s)
