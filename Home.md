@@ -13,10 +13,13 @@ Nadat ik het voor elkaar had gekregen om een totale score te krijgen op basis va
 ### Stap 4
 De World Bank Databank had precies wat ik nodig had. Met deze API kon ik de populatie van elk land ophalen aan de hand van een landscode. Gelukkig zat er in de Chess.com API ook de landscodes van de spelers, echter liep ik hier wel tegen 2 problemen aan:<br>
 1. Sommige spelers hadden hun locatie op een volledig continent gezet, deze heb ik uiteindelijk weg gefilterd.
-2. Wanneer je de totale score deelt door het aantal inwoners krijg je een enorm klein getal, dit heb ik opgelost door het getaal x1000 te doen.
+2. Wanneer je de totale score deelt door het aantal inwoners krijg je een enorm klein getal, dit heb ik opgelost door het getal x1000 te doen.
 
 ### Stap 5
-De volgende stap was om dit alles te visualiseren op de wereldkaart en ook met de juiste kleuren zodat het voor de gebruiker duidelijk is. Nadat ik de wereldkaart had ingekleurd en alles werkend had gekregen. Besloot ik om ook de andere leaderboards op te halen naast de "daily". Dit zorgde er voor dat ik een uitgebreidere visualisatie had met meer opties voor de gebruiker.
+De volgende stap was om dit alles te visualiseren op de wereldkaart en ook met de juiste kleuren zodat het voor de gebruiker duidelijk is. Nadat ik de wereldkaart had ingekleurd en alles werkend had gekregen, besloot ik om ook de andere leaderboards op te halen naast de "daily". Dit zorgde er voor dat ik een uitgebreidere visualisatie had met meer opties voor de gebruiker.
+
+### Stap 6
+De laatste stap was het finetunen van de code en het toevoegen van de laatste kleine dingetjes zoals het toevoegen van een overlay met uitleg die ook opnieuw te openen is na het sluiten.
 
 ## Opdrachten
 
