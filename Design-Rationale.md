@@ -1,0 +1,3 @@
+D3 biedt 12 verschillende soorten scales die je eenvoudig kan toepassen in je project. Van lineaire scales tot exponentiële scales. Daarnaast bieden ze niet alleen scales op basis van kleur maar ook bijvoorbeeld op grootte. Ze hebben kant en klare gradients, maar je hebt ook de mogelijkheid om deze helemaal aan te passen naar eigen wensen.
+<br><br>
+Voor mijn eigen project ben ik aan de slag gegaan met een sequential scale en een premade paarse gradient, met behulp van deze 2 elementen kleur ik de landen op mijn kaart. Ik heb hier voor gekozen omdat ik de uitgebreide opties niet nodig had en slechts een simpele gradient genoeg was.
