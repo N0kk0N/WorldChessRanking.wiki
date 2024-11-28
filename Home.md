@@ -1,4 +1,22 @@
-# World Chess Ranking - Jesse Kaptein<br>
+## Proces
+Het proces begon bij het zoeken van een geschikte API die mij genoeg aansprak om mee aan de slag te gaan. Al snel kwam ik uit bij de officiële API van Chess.com. Het aan de praat krijgen van de API was vrij eenvoudig, het zijn namelijk open endpoints dus ik had geen api key nodig om er mee te werken. Het proces zal ik nu beschrijven aan de hand van verschillende stappen.
+
+### Stap 1
+De eerste stap was het ophalen van het "daily" leaderboard, dit zorgde er voor dat ik een lijstje kreeg van de 50 beste spelers op dat moment. Mijn eerste idee was om hier een visualisatie van te maken, echter vond ik dit te simpel aangezien je de ranking al kon zien wanneer je naar de data keek.
+
+### Stap 2
+De volgende stap was om te kijken naar welke landen er allemaal voor komen in de top 50. Dit was iets meer verborgen in de data en dus vond ik dit interessanter om mee aan de slag te gaan. Ik kwam toen op het idee om de scores van elke speler te bekijken, en die scores bij elkaar op te tellen om zo de totale score van een bepaald land te vormen.
+
+### Stap 3
+Nadat ik het voor elkaar had gekregen om een totale score te krijgen op basis van de individuele scores kwam ik tot de conclusie dat die een oneerlijke ranking was, aangezien grotere landen uiteraard meer spelers hebben en dus altijd bovenaan de ranking komen. De volgende stap was om een api te zoeken waaruit ik de populatie van een bepaald land kon halen.
+
+### Stap 4
+De World Bank Databank had precies wat ik nodig had. Met deze API kon ik de populatie van elk land ophalen aan de hand van een landscode. Gelukkig zat er in de Chess.com API ook de landscodes van de spelers, echter liep ik hier wel tegen 2 problemen aan:<br>
+1. Sommige spelers hadden hun locatie op een volledig continent gezet, deze heb ik uiteindelijk weg gefilterd.
+2. Wanneer je de totale score deelt door het aantal inwoners krijg je een enorm klein getal, dit heb ik opgelost door het getaal x1000 te doen.
+
+### Stap 5
+De volgende stap was om dit alles te visualiseren op de wereldkaart en ook met de juiste kleuren zodat het voor de gebruiker duidelijk is. Nadat ik de wereldkaart had ingekleurd en alles werkend had gekregen. Besloot ik om ook de andere leaderboards op te halen naast de "daily". Dit zorgde er voor dat ik een uitgebreidere visualisatie had met meer opties voor de gebruiker.
 
 ## Opdrachten
 
