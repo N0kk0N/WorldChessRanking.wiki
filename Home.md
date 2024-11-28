@@ -19,7 +19,8 @@ De World Bank Databank had precies wat ik nodig had. Met deze API kon ik de popu
 De volgende stap was om dit alles te visualiseren op de wereldkaart en ook met de juiste kleuren zodat het voor de gebruiker duidelijk is. Nadat ik de wereldkaart had ingekleurd en alles werkend had gekregen, besloot ik om ook de andere leaderboards op te halen naast de "daily". Dit zorgde er voor dat ik een uitgebreidere visualisatie had met meer opties voor de gebruiker.
 
 ### Stap 6
-De laatste stap was het finetunen van de code en het toevoegen van de laatste kleine dingetjes zoals het toevoegen van een overlay met uitleg die ook opnieuw te openen is na het sluiten.
+De laatste stap was het finetunen van de code en het toevoegen van de laatste kleine dingetjes zoals het toevoegen van een overlay met uitleg die ook opnieuw te openen is na het sluiten. Daarnaast heb ik mijn project live gezet met behulp van Vercel. Dit ging niet gemakkelijk maar met behulp van Ali is het toch gelukt. Link naar live versie:<br>
+https://world-chess-ranking.vercel.app/
 
 ## Opdrachten
 
