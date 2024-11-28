@@ -41,3 +41,6 @@ topCountries = sortedCountries.slice(0, 3); // Extract top 3 countries
 Dit is het laatste stuk van de functie die het leaderboard fetched en update. Allereerst wordt bepaald wat de top 3 landen zijn, vervolgens wordt de gradient aangeroepen en toegepast op de landen die buiten de top 3 vallen. Zo worden de landen op de juiste manier ingekleurd.
 <br><br>
 Bron: https://www.d3indepth.com/scales/
+
+## Resultaat
+<img width="1449" alt="Scherm­afbeelding 2024-11-28 om 15 31 01" src="https://github.com/user-attachments/assets/9ffd198c-6892-4fa0-84b7-a299a335843b">
