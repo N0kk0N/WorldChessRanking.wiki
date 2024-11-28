@@ -37,7 +37,7 @@ topCountries = sortedCountries.slice(0, 3); // Extract top 3 countries
     colorScale = scaleSequential(interpolatePurples)
       .domain([sortedCountries.length, 4]); // Create color scale based on ranking
   }
-<br><b>
+<br><br>
 Dit is het laatste stuk van de functie die het leaderboard fetched en update. Allereerst wordt bepaald wat de top 3 landen zijn, vervolgens wordt de gradient aangeroepen en toegepast op de landen die buiten de top 3 vallen. Zo worden de landen op de juiste manier ingekleurd.
 <br><br>
 Bron: https://www.d3indepth.com/scales/
