@@ -22,6 +22,12 @@ De volgende stap was om dit alles te visualiseren op de wereldkaart en ook met d
 De laatste stap was het finetunen van de code en het toevoegen van de laatste kleine dingetjes zoals het toevoegen van een overlay met uitleg die ook opnieuw te openen is na het sluiten. Daarnaast heb ik mijn project live gezet met behulp van Vercel. Dit ging niet gemakkelijk maar met behulp van Ali is het toch gelukt. Link naar live versie:<br>
 https://world-chess-ranking.vercel.app/
 
+### Toekomst
+Als ik meer tijd had gehad dan zou ik graag nog mijn code willen optimaliseren. Ik ben me er van bewust dat in mijn map.svelte verschillende elementen staan die ik beter had kunnen onderverdelen in verschillende losse componenten om mijn code nog netter en korter te houden. Echter heb ik daar helaas geen tijd meer voor. Daarnaast zijn er ook nog kleine features die ik graag zou willen toevoegen als ik nog een week extra had:<br>
+- Het toevoegen van een leaderboard.
+- Het weg kunnen filteren van landen die niet voorkomen in de database.
+- Meer details over een land wanneer je er op klikt.
+
 ## Opdrachten
 
 ### Wat is een SVG?
