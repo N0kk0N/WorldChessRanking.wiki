@@ -15,7 +15,7 @@ https://svelte.dev/docs/svelte/bind
 1. https://www.chess.com/news/view/published-data-api
 2. https://documents.worldbank.org/en/publication/documents-reports/api
 
-## Onderzoek
+## Overige documentatie
 
 Ik haal een top 50 leaderboard op van de Chess API. Vervolgens bepaal ik uit welk land een speler komt en tel ik hoevaak een land voor komt in die top 50. Het land wat het vaakst voorkomt probeerde ik te versturen naar de wereldkaart in mijn map.svelte. Ik heb dit op verschillende manieren geprobeerd, maar vaak lukte het niet omdat hij steeds een error gaf. Ik kreeg zo bijvoorbeeld de error toen ik een "bind:" probeerde de error "can only bind to states or props". Na wat onderzoek kwam ik erachter dat je een bind alleen kan toepassen bij een let of een prop. Niet bij niet reactive states.
 
